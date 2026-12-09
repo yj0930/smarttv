@@ -1,10 +1,6 @@
 {
   "channelList": [
     {
-      "url": "https://www.youtube.com/watch?v=xyCB4q1wM_o",
-      "name": "非凡大探索 台北美食"
-    },
-    {
       "url": "https://www.youtube.com/watch?v=m_dhMSvUCIc",
       "name": "TVBS新聞"
     },
@@ -80,6 +76,50 @@
     {
       "url": "https://www.youtube.com/watch?v=uDqQo8a7Xmk",
       "name": "台視"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=xyCB4q1wM_o",
+      "name": "非凡大探索 台北美食"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=5H0bJf3gcH8",
+      "name": "大陸尋奇"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=cimbpAZUjzw",
+      "name": "東森綜合"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=6IquAgfvYmc",
+      "name": "寰宇新聞"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=yAUQQ0DhPxI",
+      "name": "寰宇新聞財經"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=j2QCsE5GQus",
+      "name": "全球財經"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=xvbDsoLcMIc",
+      "name": "民視政論財經"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=-Bk_tdwVDPQ",
+      "name": "中天政論"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=V1p33hqPrUk",
+      "name": "東森新聞"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=AEBeWMM1atA",
+      "name": "東森財經股市"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=pF507BLtbqU",
+      "name": "三立iNews"
     }
   ]
 }
